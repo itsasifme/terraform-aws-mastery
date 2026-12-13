@@ -6,6 +6,7 @@ Learning Terraform on AWS by building real infrastructure, step by step.
 
 ![Terraform](https://img.shields.io/badge/Terraform-%E2%89%A5%201.11-7B42BC?logo=terraform&logoColor=white)
 ![AWS Provider](https://img.shields.io/badge/AWS%20provider-~%3E%206.0-FF9900?logo=amazonwebservices&logoColor=white)
+[![Terraform CI](https://github.com/itsasifme/terraform-aws-mastery/actions/workflows/terraform.yml/badge.svg)](https://github.com/itsasifme/terraform-aws-mastery/actions/workflows/terraform.yml)
 ![Region](https://img.shields.io/badge/region-ap--south--1-232F3E)
 ![State](https://img.shields.io/badge/state-S3%20%2B%20lockfile-569A31?logo=amazons3&logoColor=white)
 
